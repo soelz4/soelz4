@@ -2,7 +2,6 @@
 
 ```diff
 + Soheil · DevOps
-+ Linux setups I can rebuild from a repo.
 ```
 
 [`Explore my desktop`](https://github.com/soelz4/dotfiles#herbstluftwm) · [`Run the on-call scheduler`](https://github.com/soelz4/oncall-planner#run-locally) · [`See the DNS architecture`](https://github.com/soelz4/powerdns-dockerized#overview)
